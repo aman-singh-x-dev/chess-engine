@@ -2,7 +2,7 @@
 
 A fully-featured chess engine built with **JavaScript** featuring an AI opponent powered by the **Minimax algorithm with Alpha-Beta Pruning**.
 
-🔗 **[Play Live](https://YOUR-USERNAME.github.io/chess-engine)**
+🔗 **[Play Live](https://aman-singh-x-dev.github.io/chess-engine/)**
 
 ---
 
@@ -47,7 +47,7 @@ Positions are scored using:
 ## How to Run Locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/chess-engine.git
+git clone https://github.com/aman-singh-x-dev/chess-engine.git
 cd chess-engine
 # Just open index.html in any browser — no build step needed!
 open index.html
@@ -60,7 +60,7 @@ open index.html
 1. Push this repo to GitHub
 2. Go to **Settings → Pages**
 3. Set source to **main branch / root**
-4. Your live link: `https://YOUR-USERNAME.github.io/chess-engine`
+4. Your live link: `https://aman-singh-x-dev.github.io/chess-engine/`
 
 ---
 
@@ -68,11 +68,11 @@ open index.html
 
 - Vanilla JavaScript (no frameworks, no dependencies)
 - HTML5 + CSS3
-- Unicode chess pieces
+- Staunton SVG chess pieces (solid black and white)
 
 ---
 
 ## Author
 
 **Aman Singh** — MCA Student, JD College of Engineering & Management, Nagpur  
-📧 krishnasi344@gmail.com | [LinkedIn](https://linkedin.com/in/aman-singh)
+📧 amankrishnasingh344@gmail.com | [GitHub](https://github.com/aman-singh-x-dev)
