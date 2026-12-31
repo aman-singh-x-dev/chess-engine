@@ -70,6 +70,9 @@ open index.html
 - HTML5 + CSS3
 - Staunton SVG chess pieces (solid black and white)
 
+### Browser Support
+Works offline in any modern desktop or mobile browser (Chrome, Edge, Firefox, Safari) with zero build step or external assets required.
+
 ---
 
 ## Author
