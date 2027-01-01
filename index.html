@@ -437,7 +437,7 @@
           <span>8</span><span>7</span><span>6</span><span>5</span>
           <span>4</span><span>3</span><span>2</span><span>1</span>
         </div>
-        <div id="board"></div>
+        <div id="board" role="region" aria-label="Chess board"></div>
       </div>
       <div class="file-labels" id="fileLabels">
         <span>a</span><span>b</span><span>c</span><span>d</span>
@@ -467,7 +467,7 @@
 
       <div class="panel-card">
         <h3>Status</h3>
-        <div id="statusBox">
+        <div id="statusBox" role="status" aria-live="polite">
           <span id="statusText">White to move</span>
           <span id="thinkingIndicator">AI is thinking...</span>
         </div>
@@ -476,9 +476,9 @@
       <div class="panel-card">
         <h3>Controls</h3>
         <div class="control-buttons">
-          <button class="ctrl-btn new-game" id="newGameBtn">⟳  New Game</button>
-          <button class="ctrl-btn" id="undoBtn">↩  Undo Move</button>
-          <button class="ctrl-btn" id="flipBtn">⇅  Flip Board</button>
+          <button class="ctrl-btn new-game" id="newGameBtn" aria-label="Start a new game">⟳  New Game</button>
+          <button class="ctrl-btn" id="undoBtn" aria-label="Undo last move">↩  Undo Move</button>
+          <button class="ctrl-btn" id="flipBtn" aria-label="Flip board orientation">⇅  Flip Board</button>
         </div>
       </div>
 
