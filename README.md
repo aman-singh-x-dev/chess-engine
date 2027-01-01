@@ -73,6 +73,9 @@ open index.html
 ### Browser Support
 Works offline in any modern desktop or mobile browser (Chrome, Edge, Firefox, Safari) with zero build step or external assets required.
 
+### Controls & Accessibility
+Includes live ARIA status announcements for turns/checkmate, labeled board region, and direct controls for starting a new game, undoing moves, flipping board orientation, and switching AI search depth.
+
 ---
 
 ## Author
